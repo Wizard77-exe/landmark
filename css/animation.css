@@ -1,1 +1,67 @@
-@keyframes nodePulse{0%,100%{box-shadow:0 0 0 4px rgba(101,231,241,.07),0 0 14px rgba(101,231,241,.16)}50%{box-shadow:0 0 0 7px rgba(101,231,241,.12),0 0 22px rgba(101,231,241,.26)}}.node-pin{animation:nodePulse 3s ease-in-out infinite}.map-node:nth-of-type(2) .node-pin{animation-delay:.4s}.map-node:nth-of-type(3) .node-pin{animation-delay:.8s}.map-node:nth-of-type(4) .node-pin{animation-delay:1.2s}.map-node:nth-of-type(5) .node-pin{animation-delay:1.6s}.map-node:nth-of-type(6) .node-pin{animation-delay:2s}.map-node:nth-of-type(7) .node-pin{animation-delay:2.4s}.hero-content>*{animation:fadeUp .75s both}.hero-content h1{animation-delay:.12s}.hero-intro{animation-delay:.24s}.hero-actions{animation-delay:.35s}@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes nodePulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 4px rgba(101, 231, 241, .07), 0 0 14px rgba(101, 231, 241, .16)
+    }
+
+    50% {
+        box-shadow: 0 0 0 7px rgba(101, 231, 241, .12), 0 0 22px rgba(101, 231, 241, .26)
+    }
+}
+
+.node-pin {
+    animation: nodePulse 3s ease-in-out infinite
+}
+
+.map-node:nth-of-type(2) .node-pin {
+    animation-delay: .4s
+}
+
+.map-node:nth-of-type(3) .node-pin {
+    animation-delay: .8s
+}
+
+.map-node:nth-of-type(4) .node-pin {
+    animation-delay: 1.2s
+}
+
+.map-node:nth-of-type(5) .node-pin {
+    animation-delay: 1.6s
+}
+
+.map-node:nth-of-type(6) .node-pin {
+    animation-delay: 2s
+}
+
+.map-node:nth-of-type(7) .node-pin {
+    animation-delay: 2.4s
+}
+
+.hero-content>* {
+    animation: fadeUp .75s both
+}
+
+.hero-content h1 {
+    animation-delay: .12s
+}
+
+.hero-intro {
+    animation-delay: .24s
+}
+
+.hero-actions {
+    animation-delay: .35s
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
